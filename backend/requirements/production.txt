@@ -1,0 +1,4 @@
+-r base.txt
+gunicorn>=23.0,<23.1
+django-whitenoise>=6.9,<6.10
+sentry-sdk>=2.20,<2.21
